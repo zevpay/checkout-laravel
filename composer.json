@@ -1,0 +1,52 @@
+{
+    "name": "zevpay/laravel",
+    "description": "Laravel integration for ZevPay Checkout — service provider, facade, webhook handling, and event dispatching",
+    "keywords": ["laravel", "zevpay", "payment", "checkout", "nigeria"],
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "ZevPay",
+            "email": "dev@zevpay.ng"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "illuminate/http": "^10.0|^11.0|^12.0",
+        "illuminate/routing": "^10.0|^11.0|^12.0",
+        "illuminate/events": "^10.0|^11.0|^12.0",
+        "illuminate/console": "^10.0|^11.0|^12.0",
+        "zevpay/zevpay-php": "^0.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0|^11.0",
+        "orchestra/testbench": "^8.0|^9.0|^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "ZevPay\\Laravel\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "ZevPay\\Laravel\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ZevPay\\Laravel\\ZevPayServiceProvider"
+            ],
+            "aliases": {
+                "ZevPay": "ZevPay\\Laravel\\Facades\\ZevPay"
+            }
+        }
+    },
+    "config": {
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
